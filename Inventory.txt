@@ -1,0 +1,8 @@
+Americano, 6.85
+Cappuccino, 7.50
+Flat White, 9.25
+Expresso, 8.10
+Latte, 9.65
+Macchiato, 6.95
+Mocha, 7.50
+Affogato, 8.35
